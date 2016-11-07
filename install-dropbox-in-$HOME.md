@@ -1,3 +1,4 @@
+```
 $ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 $ ~/.dropbox-dist/dropboxd
 This computer isn't linked to any Dropbox account...
@@ -26,3 +27,4 @@ Note: use dropbox help <command> to view usage for a specific command.
  lansync      enables or disables LAN sync
  sharelink    get a shared link for a file in your dropbox
  proxy        set proxy settings for Dropbox 
+```
